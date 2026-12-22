@@ -1,5 +1,7 @@
 # Europe Hiring Data (remote MCP server)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wiks-sq-europe-hiring-mcp-43b25111/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wiks-sq-europe-hiring-mcp-43b25111)
+
 Ask your AI assistant who is hiring in Europe. Open roles from the public career boards of 8,000+ European employers
 (Greenhouse, Lever, Ashby, Personio, Recruitee, Teamtailor, Workable, SmartRecruiters, Workday), refreshed daily.
 
