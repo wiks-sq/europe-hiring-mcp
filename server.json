@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "me.marginnotes.hiring/europe-hiring",
+  "title": "Europe Hiring Data",
+  "description": "Open jobs at 8,000+ European employers, updated daily: search roles and see who is hiring.",
+  "version": "1.0.0",
+  "websiteUrl": "https://hiring.marginnotes.me/feed/",
+  "repository": {"url": "https://github.com/wiks-sq/europe-hiring-mcp", "source": "github"},
+  "remotes": [{"type": "streamable-http", "url": "https://hiring.marginnotes.me/mcp",
+    "headers": [{"name": "Authorization", "description": "Optional. 'Bearer <feed pass key>' raises the free limits.", "isRequired": false, "isSecret": true}]}]
+}
